@@ -1,0 +1,8 @@
+# Only reviewed source and documentation are eligible for normal git add.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/prepare.py
+!/render.py
+!/master.py
